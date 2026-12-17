@@ -1,14 +1,14 @@
 ### Hi, I'm Joshep Peralta
 
-Mathematical Engineering & Data Science student at PUCMM (Dominican Republic). I build quantitative tools for evidence-based public policy, with a focus on agent-based modeling and energy systems.
+I study Mathematical Engineering and Data Science at PUCMM, in Santiago, Dominican Republic. I work on agent-based simulation for public policy and on power distribution systems.
 
-**Current work**
+**Working on**
 
-- **ASEPP (Agent Simulation Engine for Public Policy)**: a domain-independent agent-based simulation engine for building and testing policy systems without modifying its core. Regional development and labor informality serve as demonstration case studies, and the engine is designed to say when the evidence is insufficient. *The code is private for now.*
-- **OpenDSS Fundamentals for Distribution System Analysis**: course co-developer (lectures, hands-on exercises and OpenDSS scripts) with PUCMM's Energy Resilience and Microgrid Research Group and Climate Compatible Growth.
+- **ASEPP** (Agent Simulation Engine for Public Policy): a domain-independent agent-based simulation engine. Regional development and labor informality are its first case studies. It is meant to report when the evidence is not enough to answer. *The code is private for now.*
+- **OpenDSS Fundamentals for Distribution System Analysis**: a course I co-develop (lectures, hands-on exercises and OpenDSS scripts) with PUCMM's Energy Resilience and Microgrid Research Group and Climate Compatible Growth.
 
-**Writing**: [joshepmperalta.github.io](https://joshepmperalta.github.io): notes on simulation, data and policy.
+**Writing:** notes on simulation, data and policy at [joshepmperalta.github.io](https://joshepmperalta.github.io)
 
-**Elsewhere**: [LinkedIn](https://www.linkedin.com/in/joshep-peralta)
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/joshep-peralta)
 
 `Python` · `Agent-based modeling` · `Mathematical modeling` · `OpenDSS` · `Quarto`
